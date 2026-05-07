@@ -68,7 +68,4 @@ If GitHub push-protection blocks a push because it detected secrets:
 - Communication service config: [communication_manager/src/main/resources/application.yml](communication_manager/src/main/resources/application.yml#L1-L200)
 - Monitoring configs: [monitoring/configs](monitoring/configs)
 
-**Contributing / Notes**
-- Coordinated history rewrite is disruptive: notify collaborators before force-pushing.
-- Keep secrets out of commits; prefer environment-based configuration.
 
